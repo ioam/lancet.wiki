@@ -19,7 +19,8 @@ Pickler.save(imagen.Disk()[:]+imagen.Gaussian()[:], 'example2', key={'time':2})
 # In[3]:
 
 filetype = lancet.filetypes.CustomFile(
-    data_fn= lambda f: {e: Unpickler.load(f, [e]) for e in Unpickler.entries(f)},
+    data_fn= lambda f: {e: Unpickler.load(f, [e]) 
+                                for e in Unpickler.entries(f)},
     metadata_fn=lambda f: Unpickler.key(f))
 
 files = lancet.FilePattern('files', '*.hvz')
