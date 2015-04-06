@@ -12,8 +12,10 @@ from holoviews.core.io import Unpickler, Pickler
 
 # In[2]:
 
-Pickler.save(imagen.Gaussian()[:]+imagen.Disk()[:], 'example1', key={'time':1})
-Pickler.save(imagen.Disk()[:]+imagen.Gaussian()[:], 'example2', key={'time':2})
+Pickler.save(imagen.Gaussian()[:]+imagen.Disk()[:], 
+             'example1', key={'time':1})
+Pickler.save(imagen.Disk()[:]+imagen.Gaussian()[:], 
+             'example2', key={'time':2})
 
 
 # In[3]:
