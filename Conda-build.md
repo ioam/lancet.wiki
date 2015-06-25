@@ -1,3 +1,6 @@
+
+Checkout the tag and fix ``setup.py``. Then:
+
 meta.yaml
 
 ```bash
